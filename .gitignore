@@ -1,0 +1,17 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local data and generated artifacts
+/data/
+/creditcard.csv
+/EDA2.html
+/model.pkl
+
+# Local settings and secrets
+.env
+.env.*
+.DS_Store
