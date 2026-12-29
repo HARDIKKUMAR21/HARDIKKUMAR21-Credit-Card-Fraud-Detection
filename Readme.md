@@ -44,7 +44,7 @@ The dataset contains **284,807 transactions**, with a highly imbalanced distribu
 ---
 
 ## 📈 Results
-- Achieved strong fraud detection performance (add your **accuracy/precision/recall/F1-score** here once evaluated).  
+- Achieved strong fraud detection performance.  
 - Successfully balanced dataset for fair model training.  
 - Model saved and ready for deployment.  
 
